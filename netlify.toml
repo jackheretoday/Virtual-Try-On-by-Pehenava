@@ -1,0 +1,13 @@
+# Netlify configuration for Next.js (App Router)
+# Netlify will auto-detect Next.js, but this file pins the build command and publish dir.
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+# Use the official Next.js plugin/runtime
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+# Optional: ensure Node 18+ in Netlify env (comment out if you set in UI)
+[build.environment]
+  NODE_VERSION = "18"
